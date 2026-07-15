@@ -7,41 +7,41 @@
 ## Pages
 
 ### Home
-https://shadow-core-0115ebf1.zappy5.app
+https://example.com
 Unlock elite Discord server management with our private gaming community. Master bot commands, recruit top players, and enforce ironclad rules. Join the shadows now.
 
 ### Bot Administration
-https://shadow-core-0115ebf1.zappy5.app/bot-administration
+https://example.com/bot-administration
 Take full control of bot discord carl bot configurations inside our staff portal. Streamline automation, tweak permissions, and dominate your server&#39;s backend with surgical precision.
 
 ### Recruitment Screening
-https://shadow-core-0115ebf1.zappy5.app/recruitment-screening
+https://example.com/recruitment-screening
 Filter out the noise and screen new members like a shadow operative. Use carl bot discord bots to vet applicants and handpick your elite squad. Enter the inner circle.
 
 ### Rules and Procedures
-https://shadow-core-0115ebf1.zappy5.app/rules-procedures
+https://example.com/rules-procedures
 Codify your server&#39;s law using advanced bot protocols. Our staff-only hub ensures every rule is enforced, every violation logged, and order maintained—no exceptions.
 
 ### Contact Management
-https://shadow-core-0115ebf1.zappy5.app/contact-management
+https://example.com/contact-management
 Manage member relations with classified precision. Leverage bot discord carl bot tools to organize contacts, resolve issues, and keep your community tightly knit behind closed doors.
 
 ### Thank You | Shadow Core
-https://shadow-core-0115ebf1.zappy5.app/thank-you
+https://example.com/thank-you
 Shadow Core - Thank You | Shadow Core
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://shadow-core-0115ebf1.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://shadow-core-0115ebf1.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://shadow-core-0115ebf1.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -51,8 +51,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://shadow-core-0115ebf1.zappy5.app/contact-management
-- Endpoint: https://shadow-core-0115ebf1.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact-management
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -82,6 +82,6 @@ Gaming Community / Discord Server Management
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://shadow-core-0115ebf1.zappy5.app/sitemap.xml
-- Robots: https://shadow-core-0115ebf1.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://shadow-core-0115ebf1.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
